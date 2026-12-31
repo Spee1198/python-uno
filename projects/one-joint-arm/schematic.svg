@@ -1020,15 +1020,15 @@
 <rect x="590" y="179" width="12" height="12" rx="2" fill="#222" stroke="none"/>
 <circle cx="930" cy="110" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="930" y="115" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">3</text>
-<path d="M565 455V560H564V660" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M565 455V560H564V660" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M565 455V560H942V660" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M565 455V560H942V660" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
 <rect x="559" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<rect x="558" y="654" width="12" height="12" rx="2" fill="#222" stroke="none"/>
+<rect x="936" y="654" width="12" height="12" rx="2" fill="#222" stroke="none"/>
 <circle cx="565" cy="540" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="565" y="545" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">4</text>
-<path d="M202 545H298V660" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M202 545H298V660" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
-<rect x="292" y="654" width="12" height="12" rx="2" fill="#222" stroke="none"/>
+<path d="M202 545H280V480H587V455" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M202 545H280V480H587V455" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<rect x="581" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
 <circle cx="245" cy="545" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="245" y="550" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">5</text>
 <path d="M202 575H320V500H543V455" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
@@ -1049,8 +1049,8 @@
 <text x="60" y="1030" font-size="19" fill="#111" text-anchor="start" font-weight="bold">1   Servo plug BROWN → top − (blue) rail, hole in line with column 53   [male-male]</text>
 <text x="60" y="1062" font-size="19" fill="#111" text-anchor="start" font-weight="bold">2   Servo plug RED → top + (red) rail, hole in line with column 55   [male-male]</text>
 <text x="60" y="1094" font-size="19" fill="#111" text-anchor="start" font-weight="bold">3   Servo plug ORANGE → Uno digital pin ~9   [male-male]</text>
-<text x="60" y="1126" font-size="19" fill="#111" text-anchor="start" font-weight="bold">4   Uno POWER header, GND next to 5V → top − (blue) rail, hole in line with column 22   [male-male]</text>
-<text x="60" y="1174" font-size="19" fill="#111" text-anchor="start">5   Joystick GND → top − (blue) rail, hole in line with column 3   [female-male]</text>
+<text x="60" y="1126" font-size="19" fill="#111" text-anchor="start" font-weight="bold">4   Uno POWER header, GND next to 5V → top − (blue) rail, hole in line with column 49   [male-male]</text>
+<text x="60" y="1174" font-size="19" fill="#111" text-anchor="start">5   Joystick GND → Uno POWER header, the second GND   [female-male]</text>
 <text x="60" y="1206" font-size="19" fill="#111" text-anchor="start">6   Joystick +5V → Uno POWER header 5V   [female-male]</text>
 <text x="60" y="1238" font-size="19" fill="#111" text-anchor="start">7   Joystick VRx → Uno ANALOG IN A0   [female-male]</text>
 <text x="60" y="1270" font-size="19" fill="#111" text-anchor="start">8   Joystick SW → Uno digital pin 2   [female-male]</text>
