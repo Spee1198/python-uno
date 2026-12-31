@@ -14,9 +14,31 @@ Unplug USB and the power module before wiring.
 
 ![Wiring diagram](schematic.svg)
 
+## Setup
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Arduino CLI](https://docs.arduino.cc/arduino-cli/installation/).
+Plug in the Uno, then run these once from the repository root:
+
+```sh
+arduino-cli core update-index
+arduino-cli core install arduino:avr
+arduino-cli lib install Servo ServoEasing@4.0.0
+arduino-cli board list
+cd uno-python
+arduino-cli compile --fqbn arduino:avr:uno firmware
+arduino-cli upload --verify -p PORT --fqbn arduino:avr:uno firmware
+```
+
+Replace `PORT` with the Uno's port from `board list`, such as `COM3` on Windows, `/dev/ttyACM0` on Linux, or `/dev/cu.usbmodem1101` on macOS.
+
 ## Run
 
-From this folder:
+Turn on the breadboard power module. From the repository root:
+
+```sh
+cd projects/one-joint-arm
+uv run step2_joystick.py
+```
 
 | Command | What it does |
 |---|---|
@@ -25,3 +47,6 @@ From this folder:
 | `uv run step3_record_replay.py` | Records and replays moves |
 
 Press Ctrl+C to stop.
+
+If a script cannot open the board, close the serial monitor and any other script using it.
+Upload the firmware again if another sketch was uploaded to the board.
