@@ -1,0 +1,9 @@
+[project]
+name = "one-joint-arm"
+version = "0.1.0"
+description = "Steer a servo arm with a joystick, then record and replay its moves"
+requires-python = ">=3.11"
+dependencies = ["uno-python"]
+
+[tool.uv.sources]
+uno-python = { path = "../../uno-python", editable = true }
