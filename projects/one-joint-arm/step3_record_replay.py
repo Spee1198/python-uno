@@ -11,7 +11,7 @@ SETTLE_S = 0.5
 @dataclass(frozen=True)
 class Frame:
     time_s: float
-    degrees: float
+    degrees: int
 
 
 def steer_until_click(arm: Arm, button: Button) -> list[Frame]:
