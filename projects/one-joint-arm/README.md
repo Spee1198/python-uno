@@ -21,7 +21,7 @@ From this folder:
 | Command | What it does |
 |---|---|
 | `uv run step1_servo.py` | Moves to 0, 90, then 180 degrees |
-| `uv run step2_joystick.py` | Steers with the joystick |
+| `uv run step2_joystick.py` | Steers with the joystick, and reloads `arm.py` when you save it |
 | `uv run step3_record_replay.py` | Records and replays moves |
 
 Press Ctrl+C to stop.

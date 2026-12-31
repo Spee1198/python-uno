@@ -8,7 +8,7 @@ from serial.tools import list_ports
 
 ARDUINO_USB_VENDOR_ID = 0x2341
 BAUD_RATE = 115200  # Matches BAUD_RATE in firmware/firmware.ino.
-READY_MESSAGE = "ready uno-python 1"  # Matches READY_MESSAGE in firmware/firmware.ino.
+READY_MESSAGE = "ready uno-python 2"  # Matches READY_MESSAGE in firmware/firmware.ino.
 STARTUP_TIMEOUT_S = 5.0
 REPLY_TIMEOUT_S = 1.0
 
@@ -19,6 +19,9 @@ BUILTIN_LED_PIN = 13
 PWM_MAX = 255
 ANALOG_MAX = 1023
 SERVO_MAX_DEGREES = 180
+# The Servo library's pulse widths for 0 and 180 degrees.
+SERVO_MIN_PULSE_US = 544
+SERVO_MAX_PULSE_US = 2400
 MIN_TONE_HZ = 31
 MAX_TONE_HZ = 65535
 CM_PER_US = 0.0343  # Speed of sound at 20 C.
@@ -158,6 +161,13 @@ class Servo:
     def move_to(self, degrees: float) -> None:
         _check_range("degrees", degrees, 0, SERVO_MAX_DEGREES)
         self._uno.send("S", self._pin, round(degrees))
+
+    def glide_to(self, degrees: float) -> None:
+        """Ease toward an angle. The Uno does the in-between steps."""
+        _check_range("degrees", degrees, 0, SERVO_MAX_DEGREES)
+        span_us = SERVO_MAX_PULSE_US - SERVO_MIN_PULSE_US
+        pulse_us = SERVO_MIN_PULSE_US + degrees / SERVO_MAX_DEGREES * span_us
+        self._uno.send("G", self._pin, round(pulse_us))
 
 
 class Buzzer:

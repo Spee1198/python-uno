@@ -1,4 +1,5 @@
-#include <Servo.h>
+#define DISABLE_COMPLEX_FUNCTIONS  // Only linear moves are used, which saves flash.
+#include <ServoEasing.hpp>
 
 const unsigned long BAUD_RATE = 115200;
 const byte FIRST_PIN = 2;  // Pins 0 and 1 carry the USB link.
@@ -7,9 +8,10 @@ const byte LAST_PIN = A5;
 const byte LINE_LENGTH = 40;
 const unsigned long ECHO_TIMEOUT_US = 30000;
 const unsigned int TRIGGER_PULSE_US = 10;
-const char READY_MESSAGE[] = "ready uno-python 1";
+const unsigned long GLIDE_MS = 60;  // Longer than the gap between commands, so motion does not stall.
+const char READY_MESSAGE[] = "ready uno-python 2";
 
-Servo servos[LAST_DIGITAL_PIN - FIRST_PIN + 1];
+ServoEasing servos[LAST_DIGITAL_PIN - FIRST_PIN + 1];
 bool hasUsedServo = false;
 char line[LINE_LENGTH];
 byte lineLength = 0;
@@ -38,9 +40,26 @@ void writePwm(long pin, long level) {
 
 void writeServo(long pin, long angle) {
   if (pin > LAST_DIGITAL_PIN) return replyError("servo needs a pin from 2 to 13");
-  Servo &servo = servos[pin - FIRST_PIN];
-  servo.write(angle);
-  if (!servo.attached()) servo.attach(pin);
+  ServoEasing &servo = servos[pin - FIRST_PIN];
+  if (!servo.attached()) {
+    servo.attach(pin, (int)angle);
+  } else {
+    servo.stop();
+    servo.write((int)angle);
+  }
+  hasUsedServo = true;
+  replyOk(0);
+}
+
+void glideServo(long pin, long pulseUs) {
+  if (pin > LAST_DIGITAL_PIN) return replyError("servo needs a pin from 2 to 13");
+  if (pulseUs < MIN_PULSE_WIDTH || pulseUs > MAX_PULSE_WIDTH) return replyError("bad pulse width");
+  ServoEasing &servo = servos[pin - FIRST_PIN];
+  if (!servo.attached()) {
+    servo.attach(pin, (int)pulseUs);
+  } else {
+    servo.startEaseToD((int)pulseUs, GLIDE_MS);
+  }
   hasUsedServo = true;
   replyOk(0);
 }
@@ -61,7 +80,10 @@ void readEcho(long triggerPin, long echoPin) {
 }
 
 void releasePins() {
-  for (Servo &servo : servos) servo.detach();
+  for (ServoEasing &servo : servos) {
+    servo.stop();
+    servo.detach();
+  }
   for (byte pin = FIRST_PIN; pin <= LAST_PIN; pin++) {
     noTone(pin);
     digitalWrite(pin, LOW);
@@ -79,6 +101,7 @@ void runPinCommand(char command, long pin, long first, long second) {
     case 'P': return writePwm(pin, first);
     case 'A': return readAnalog(pin);
     case 'S': return writeServo(pin, first);
+    case 'G': return glideServo(pin, first);
     case 'T': tone(pin, first, second); return replyOk(0);
     case 'U': return readEcho(pin, first);
     default: return replyError("unknown command");

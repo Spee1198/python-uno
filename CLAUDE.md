@@ -21,7 +21,7 @@ Run from `uno-python/`. Find the port with `arduino-cli board list`. It was COM3
 - Upload: `arduino-cli upload --verify -p COM3 --fqbn arduino:avr:uno firmware`
 - Format and lint: `uvx ruff format .` then `uvx ruff check .`
 
-A new machine needs `arduino-cli core install arduino:avr` and `arduino-cli lib install Servo`.
+A new machine needs `arduino-cli core install arduino:avr` and `arduino-cli lib install Servo ServoEasing@4.0.0`.
 
 ## Protocol
 
