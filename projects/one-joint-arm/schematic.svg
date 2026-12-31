@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1340" font-family="Arial, sans-serif">
-<rect x="0" y="0" width="1400" height="1340" rx="0" fill="#fff" stroke="none"/>
-<text x="40" y="44" font-size="26" fill="#111" text-anchor="start" font-weight="bold">One-joint arm wiring</text>
-<text x="40" y="72" font-size="17" fill="#111" text-anchor="start">Step 1: wires 1 to 4. Step 2: add wires 5 to 8. Unplug everything while wiring.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1440" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1400" height="1440" rx="0" fill="#fff" stroke="none"/>
+<text x="40" y="40" font-size="26" fill="#111" text-anchor="start" font-weight="bold">One-joint arm wiring</text>
+<text x="40" y="66" font-size="17" fill="#111" text-anchor="start">Step 1: wires 1 to 4. Step 2: add wires 5 to 8. Unplug everything while wiring.</text>
+<g transform="translate(0 390)">
 <rect x="330" y="170" width="480" height="300" rx="14" fill="#00838f" stroke="none"/>
 <rect x="300" y="205" width="90" height="80" rx="4" fill="#c9ced3" stroke="none"/>
 <text x="345" y="250" font-size="13" fill="#111" text-anchor="middle">USB</text>
@@ -80,6 +81,7 @@
 <text x="745" y="394" font-size="12" fill="#fff" text-anchor="middle">ATmega328P</text>
 <rect x="318" y="176" width="44" height="22" rx="4" fill="#d9d9d9" stroke="none"/>
 <text x="340" y="164" font-size="11" fill="#111" text-anchor="middle">reset button</text>
+</g><g transform="translate(0 -490)">
 <rect x="230" y="610" width="940" height="345" rx="8" fill="#f1efe8" stroke="#999"/>
 <path d="M250 629H1150" stroke="#d62828" stroke-width="3"/>
 <path d="M250 671H1150" stroke="#1d4ed8" stroke-width="3"/>
@@ -956,17 +958,17 @@
 <rect x="262" y="776" width="884" height="16" rx="2" fill="#ddd9cc" stroke="none"/>
 <rect x="1055" y="595" width="180" height="375" rx="8" fill="#20262e" stroke="none"/>
 <text x="1110" y="616" font-size="11" fill="#fff" text-anchor="middle">jumper for top rails</text>
-<rect x="1068" y="624" width="26" height="18" rx="2" fill="#ffd54f" stroke="none"/>
-<text x="1081" y="637" font-size="10" fill="#111" text-anchor="middle" font-weight="bold">5V</text>
-<rect x="1098" y="624" width="26" height="18" rx="2" fill="#555" stroke="none"/>
-<text x="1111" y="637" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="1068" y="624" width="26" height="18" rx="2" fill="#555" stroke="none"/>
+<text x="1081" y="637" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<rect x="1098" y="624" width="26" height="18" rx="2" fill="#ffd54f" stroke="none"/>
+<text x="1111" y="637" font-size="10" fill="#111" text-anchor="middle" font-weight="bold">OFF</text>
 <rect x="1128" y="624" width="26" height="18" rx="2" fill="#555" stroke="none"/>
 <text x="1141" y="637" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">3.3V</text>
 <text x="1110" y="904" font-size="11" fill="#fff" text-anchor="middle">jumper for bottom rails</text>
-<rect x="1068" y="912" width="26" height="18" rx="2" fill="#555" stroke="none"/>
-<text x="1081" y="925" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
-<rect x="1098" y="912" width="26" height="18" rx="2" fill="#ffd54f" stroke="none"/>
-<text x="1111" y="925" font-size="10" fill="#111" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="1068" y="912" width="26" height="18" rx="2" fill="#ffd54f" stroke="none"/>
+<text x="1081" y="925" font-size="10" fill="#111" text-anchor="middle" font-weight="bold">5V</text>
+<rect x="1098" y="912" width="26" height="18" rx="2" fill="#555" stroke="none"/>
+<text x="1111" y="925" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">OFF</text>
 <rect x="1128" y="912" width="26" height="18" rx="2" fill="#555" stroke="none"/>
 <text x="1141" y="925" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">3.3V</text>
 <rect x="1180" y="660" width="70" height="50" rx="4" fill="#000" stroke="none"/>
@@ -983,76 +985,74 @@
 <rect x="1255" y="850" width="110" height="65" rx="4" fill="#222" stroke="none"/>
 <text x="1310" y="878" font-size="13" fill="#fff" text-anchor="middle">9V 1A wall</text>
 <text x="1310" y="898" font-size="13" fill="#fff" text-anchor="middle">adapter</text>
-<rect x="1150" y="170" width="180" height="120" rx="8" fill="#1565c0" stroke="none"/>
-<circle cx="1290" cy="170" r="26" fill="#eceff1"/>
-<rect x="1278" y="105" width="24" height="70" rx="10" fill="#eceff1" stroke="none"/>
-<text x="1275" y="231" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">SG90 servo</text>
-<rect x="1150" y="204" width="34" height="74" rx="2" fill="#111" stroke="none"/>
-<text x="1190" y="219" font-size="11" fill="#fff" text-anchor="start">orange</text>
-<text x="1190" y="244" font-size="11" fill="#fff" text-anchor="start">brown</text>
-<text x="1190" y="269" font-size="11" fill="#fff" text-anchor="start">red</text>
-<text x="1240" y="312" font-size="13" fill="#111" text-anchor="middle">one 3-hole plug</text>
-<rect x="40" y="500" width="140" height="190" rx="8" fill="#111" stroke="none"/>
-<circle cx="100" cy="595" r="48" fill="#444"/><circle cx="100" cy="595" r="26" fill="#222"/>
-<text x="110" y="525" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">Joystick</text>
-<rect x="180" y="541" width="22" height="8" rx="1" fill="#c9a227" stroke="none"/>
-<text x="172" y="549" font-size="12" fill="#fff" text-anchor="end">GND</text>
-<rect x="180" y="571" width="22" height="8" rx="1" fill="#c9a227" stroke="none"/>
-<text x="172" y="579" font-size="12" fill="#fff" text-anchor="end">+5V</text>
-<rect x="180" y="601" width="22" height="8" rx="1" fill="#c9a227" stroke="none"/>
-<text x="172" y="609" font-size="12" fill="#fff" text-anchor="end">VRx</text>
-<rect x="180" y="631" width="22" height="8" rx="1" fill="#c9a227" stroke="none"/>
-<text x="172" y="639" font-size="12" fill="#fff" text-anchor="end">VRy</text>
-<rect x="180" y="661" width="22" height="8" rx="1" fill="#c9a227" stroke="none"/>
-<text x="172" y="669" font-size="12" fill="#fff" text-anchor="end">SW</text>
-<path d="M1150 240H998V660" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M1150 240H998V660" fill="none" stroke="#7a4a21" stroke-width="5" stroke-linejoin="round"/>
-<rect x="992" y="654" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="998" cy="545" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="998" y="550" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">1</text>
-<path d="M1150 265H1026V640" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M1150 265H1026V640" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round"/>
-<rect x="1020" y="634" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="1026" cy="510" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="1026" y="515" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">2</text>
-<path d="M1150 215H1120V110H596V185" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M1150 215H1120V110H596V185" fill="none" stroke="#f08c00" stroke-width="5" stroke-linejoin="round"/>
-<rect x="590" y="179" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="930" cy="110" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="930" y="115" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">3</text>
-<path d="M565 455V560H942V660" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M565 455V560H942V660" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
-<rect x="559" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<rect x="936" y="654" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="565" cy="540" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="565" y="545" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">4</text>
-<path d="M202 545H280V480H587V455" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M202 545H280V480H587V455" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
-<rect x="581" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="245" cy="545" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="245" y="550" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">5</text>
-<path d="M202 575H320V500H543V455" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M202 575H320V500H543V455" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round"/>
-<rect x="537" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="400" cy="500" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="400" y="505" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">6</text>
-<path d="M202 605H340V525H660V455" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M202 605H340V525H660V455" fill="none" stroke="#2a7de1" stroke-width="5" stroke-linejoin="round"/>
-<rect x="654" y="449" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="620" cy="525" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="620" y="530" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">7</text>
-<path d="M202 665H215V720H20V140H758V185" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M202 665H215V720H20V140H758V185" fill="none" stroke="#2a9d3a" stroke-width="5" stroke-linejoin="round"/>
-<rect x="752" y="179" width="12" height="12" rx="2" fill="#222" stroke="none"/>
-<circle cx="20" cy="330" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="20" y="335" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">8</text>
-<text x="60" y="1030" font-size="19" fill="#111" text-anchor="start" font-weight="bold">1   Servo plug BROWN → top − (blue) rail, hole in line with column 53   [male-male]</text>
-<text x="60" y="1062" font-size="19" fill="#111" text-anchor="start" font-weight="bold">2   Servo plug RED → top + (red) rail, hole in line with column 55   [male-male]</text>
-<text x="60" y="1094" font-size="19" fill="#111" text-anchor="start" font-weight="bold">3   Servo plug ORANGE → Uno digital pin ~9   [male-male]</text>
-<text x="60" y="1126" font-size="19" fill="#111" text-anchor="start" font-weight="bold">4   Uno POWER header, GND next to 5V → top − (blue) rail, hole in line with column 49   [male-male]</text>
-<text x="60" y="1174" font-size="19" fill="#111" text-anchor="start">5   Joystick GND → Uno POWER header, the second GND   [female-male]</text>
-<text x="60" y="1206" font-size="19" fill="#111" text-anchor="start">6   Joystick +5V → Uno POWER header 5V   [female-male]</text>
-<text x="60" y="1238" font-size="19" fill="#111" text-anchor="start">7   Joystick VRx → Uno ANALOG IN A0   [female-male]</text>
-<text x="60" y="1270" font-size="19" fill="#111" text-anchor="start">8   Joystick SW → Uno digital pin 2   [female-male]</text>
-<text x="60" y="1310" font-size="16" fill="#111" text-anchor="start">Top jumper on 5V, bottom jumper on OFF. Check the jumper labels printed on your module. VRy stays empty.</text>
+</g>
+<rect x="1150" y="500" width="180" height="110" rx="8" fill="#1565c0" stroke="none"/>
+<rect x="1150" y="505" width="34" height="66" rx="2" fill="#111" stroke="none"/>
+<text x="1190" y="524" font-size="11" fill="#fff" text-anchor="start">red</text>
+<text x="1190" y="549" font-size="11" fill="#fff" text-anchor="start">brown</text>
+<text x="1190" y="566" font-size="11" fill="#fff" text-anchor="start">orange</text>
+<text x="1275" y="540" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">SG90 servo</text>
+<text x="1240" y="634" font-size="13" fill="#111" text-anchor="middle">one 3-hole plug</text>
+<rect x="490" y="960" width="320" height="110" rx="8" fill="#111" stroke="none"/>
+<circle cx="650" cy="1025" r="30" fill="#444"/>
+<text x="770" y="1050" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">Joystick</text>
+<rect x="526" y="952" width="8" height="20" rx="1" fill="#c9a227" stroke="none"/>
+<text x="530" y="988" font-size="12" fill="#fff" text-anchor="middle">GND</text>
+<rect x="586" y="952" width="8" height="20" rx="1" fill="#c9a227" stroke="none"/>
+<text x="590" y="988" font-size="12" fill="#fff" text-anchor="middle">+5V</text>
+<rect x="646" y="952" width="8" height="20" rx="1" fill="#c9a227" stroke="none"/>
+<text x="650" y="988" font-size="12" fill="#fff" text-anchor="middle">VRx</text>
+<rect x="706" y="952" width="8" height="20" rx="1" fill="#c9a227" stroke="none"/>
+<text x="710" y="988" font-size="12" fill="#fff" text-anchor="middle">VRy</text>
+<rect x="766" y="952" width="8" height="20" rx="1" fill="#c9a227" stroke="none"/>
+<text x="770" y="988" font-size="12" fill="#fff" text-anchor="middle">SW</text>
+<path d="M1150 545 L998 545 L998 440" fill="none" stroke="#7a4a21" stroke-width="5" stroke-linejoin="round"/>
+<rect x="1145" y="540" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="993" y="435" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="998" cy="500" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="998" y="505" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">1</text>
+<path d="M1150 520 L1026 520 L1026 420" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round"/>
+<rect x="1145" y="515" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="1021" y="415" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="1090" cy="520" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="1090" y="525" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">2</text>
+<path d="M1150 562 L596 562 L596 575" fill="none" stroke="#f08c00" stroke-width="5" stroke-linejoin="round"/>
+<rect x="1145" y="557" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="591" y="570" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="940" cy="562" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="940" y="567" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">3</text>
+<path d="M486 575 L486 500 L942 500 L942 440" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<rect x="481" y="570" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="937" y="435" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="700" cy="500" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="700" y="505" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">4</text>
+<path d="M530 952 L530 930 L200 930 L200 90 L900 90 L900 440" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<rect x="525" y="947" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="895" y="435" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="200" cy="700" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="200" y="705" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">5</text>
+<path d="M590 952 L590 905 L543 905 L543 845" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round"/>
+<rect x="585" y="947" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="538" y="840" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="543" cy="878" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="543" y="883" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">6</text>
+<path d="M650 952 L650 905 L660 905 L660 845" fill="none" stroke="#2a7de1" stroke-width="5" stroke-linejoin="round"/>
+<rect x="645" y="947" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="655" y="840" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="660" cy="878" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="660" y="883" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">7</text>
+<path d="M770 952 L770 905 L880 905 L880 572 L758 572 L758 575" fill="none" stroke="#2a9d3a" stroke-width="5" stroke-linejoin="round"/>
+<rect x="765" y="947" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<rect x="753" y="570" width="10" height="10" rx="2" fill="#222" stroke="none"/>
+<circle cx="880" cy="750" r="13" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="880" y="755" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">8</text>
+<text x="60" y="1125" font-size="19" fill="#111" text-anchor="start" font-weight="bold">1   Servo plug BROWN → − (blue) rail, column 53   [male-male]</text>
+<text x="60" y="1157" font-size="19" fill="#111" text-anchor="start" font-weight="bold">2   Servo plug RED → + (red) rail, column 55   [male-male]</text>
+<text x="60" y="1189" font-size="19" fill="#111" text-anchor="start" font-weight="bold">3   Servo plug ORANGE → Uno pin ~9   [male-male]</text>
+<text x="60" y="1221" font-size="19" fill="#111" text-anchor="start" font-weight="bold">4   Uno GND next to pin 13 → − (blue) rail, column 49   [male-male]</text>
+<text x="60" y="1269" font-size="19" fill="#111" text-anchor="start">5   Joystick GND → − (blue) rail, column 46   [female-male]</text>
+<text x="60" y="1301" font-size="19" fill="#111" text-anchor="start">6   Joystick +5V → Uno 5V   [female-male]</text>
+<text x="60" y="1333" font-size="19" fill="#111" text-anchor="start">7   Joystick VRx → Uno A0   [female-male]</text>
+<text x="60" y="1365" font-size="19" fill="#111" text-anchor="start">8   Joystick SW → Uno pin 2   [female-male]</text>
+<text x="60" y="1415" font-size="16" fill="#111" text-anchor="start">Use the rail pair nearest the Uno, with its module jumper on 5V and the other on OFF. VRy stays empty.</text>
 </svg>
