@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "changelog-path": "CHANGELOG.md",
+      "changelog-sections": [
+        {
+          "section": "Features",
+          "type": "feat"
+        },
+        {
+          "section": "Bug Fixes",
+          "type": "fix"
+        },
+        {
+          "section": "Performance",
+          "type": "perf"
+        },
+        {
+          "section": "Refactoring",
+          "type": "refactor"
+        },
+        {
+          "section": "Documentation",
+          "type": "docs"
+        },
+        {
+          "section": "Tests",
+          "type": "test"
+        },
+        {
+          "hidden": true,
+          "section": "Chores",
+          "type": "chore"
+        }
+      ],
+      "extra-files": [
+        {
+          "jsonpath": "$.project.version",
+          "path": "uno-python/pyproject.toml",
+          "type": "toml"
+        }
+      ],
+      "initial-version": "0.1.0",
+      "package-name": "python-uno",
+      "release-type": "simple"
+    }
+  }
+}
