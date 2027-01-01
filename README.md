@@ -89,6 +89,35 @@ Suites today:
 Hardware checks stay manual by design: CI has no Uno attached. Each
 project README lists the wiring and run steps for its real-board check.
 
+## Releases
+
+Semantic versioning, milestone releases. A merged pull request is not
+a release. A version is cut when something changes for a user of the
+code: a new project working on real hardware, a library API change, or
+a fix worth naming.
+
+- Patch, `0.1.1`: a fix with no API change.
+- Minor, `0.2.0`: new capability or a new working project, API stays
+  compatible. While the version is `0.x`, a breaking API change also
+  bumps the minor number.
+- Major, `1.0.0`: the library API is stable enough to promise
+  compatibility.
+
+How a release happens:
+
+1. The milestone pull request bumps the version in `pyproject.toml`
+   and moves the `Unreleased` notes in `CHANGELOG.md` under the new
+   version.
+2. CI passes, the pull request merges to main.
+3. A GitHub Release is created from main with tag `vX.Y.Z` and the
+   changelog section as its notes.
+
+`v0.1.0` is the first release, cut once Docker CI is merged and green.
+Release automation (a tool that drafts the version bump and notes from
+commit messages) waits until releases are frequent or other people
+depend on the library. Until then the manual step is smaller than the
+tooling.
+
 ## Known limits
 
 - Servo position is open loop from Python. The servo holds its angle with
