@@ -91,32 +91,30 @@ project README lists the wiring and run steps for its real-board check.
 
 ## Releases
 
-Semantic versioning, milestone releases. A merged pull request is not
-a release. A version is cut when something changes for a user of the
-code: a new project working on real hardware, a library API change, or
-a fix worth naming.
+Semantic versioning, automated by Release Please. Nobody edits the
+changelog or version numbers by hand, which matters when AI writes
+most of the code.
 
-- Patch, `0.1.1`: a fix with no API change.
-- Minor, `0.2.0`: new capability or a new working project, API stays
-  compatible. While the version is `0.x`, a breaking API change also
-  bumps the minor number.
-- Major, `1.0.0`: the library API is stable enough to promise
-  compatibility.
+How it works:
 
-How a release happens:
+1. Every pull request title uses Conventional Commits: `feat:` new
+   capability, `fix:` bug fix, `docs:` docs, `test:` tests,
+   `refactor:` no behavior change, `chore:` maintenance. A breaking
+   change adds `!`, as in `feat!: ...`.
+2. Squash merging to main feeds those titles to Release Please. It
+   keeps one release pull request open with the next version bump,
+   the generated `CHANGELOG.md` entries grouped by type, and the
+   version updated in `version.txt` and
+   `uno-python/pyproject.toml`.
+3. Merging that release pull request cuts the GitHub Release and tag,
+   for example `v0.1.0`, with the changelog section as its notes.
+   Until it merges, changes keep accumulating in the same release
+   pull request, so a release is a milestone, not every merge.
 
-1. The milestone pull request bumps the version in `pyproject.toml`
-   and moves the `Unreleased` notes in `CHANGELOG.md` under the new
-   version.
-2. CI passes, the pull request merges to main.
-3. A GitHub Release is created from main with tag `vX.Y.Z` and the
-   changelog section as its notes.
-
-`v0.1.0` is the first release, cut once Docker CI is merged and green.
-Release automation (a tool that drafts the version bump and notes from
-commit messages) waits until releases are frequent or other people
-depend on the library. Until then the manual step is smaller than the
-tooling.
+Version rules: `fix:` bumps patch, `feat:` bumps minor, a breaking
+change bumps minor while the version is `0.x` and major after
+`1.0.0`. The first release is `v0.1.0`, proposed after Docker CI
+merges. `AGENTS.md` carries these rules for AI coding tools.
 
 ## Known limits
 
